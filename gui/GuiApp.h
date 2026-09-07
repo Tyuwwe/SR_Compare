@@ -227,6 +227,7 @@ private:
         float renderScale = 0.5f;
         int outputResIndex = 1; // index into kOutputResolutions
         char cameraPathFile[260] = {};
+        float cameraSpeed = 1.f; // WASD move-speed multiplier (0.1..3)
         int viewerUpscaler = 1; // 0 = native, 1..N = listUpscalers() entries
         int viewerFg = 0;       // 0 = none, 1 = FSR3, 2 = NFRU
         struct CompareSlot {

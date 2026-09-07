@@ -45,7 +45,7 @@ void Camera::updateFreeFly(const Window::Input& input, float dt) {
     const Vec3 right = normalize(cross(forward, worldUp));
 
     const bool fast = input.keys[kKeyShift] != 0;
-    const float speed = fast ? 16.f : 4.f;
+    const float speed = (fast ? 16.f : 4.f) * moveSpeed;
 
     Vec3 move{0.f, 0.f, 0.f};
     if (input.keys['W']) move += forward;

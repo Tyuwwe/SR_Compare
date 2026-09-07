@@ -3496,6 +3496,7 @@ void GuiApp::updateCamera(float dt) {
         in.mouseDX = io.MouseDelta.x;
         in.mouseDY = io.MouseDelta.y;
     }
+    camera_.moveSpeed = ui_.cameraSpeed;
     camera_.updateFreeFly(in, dt);
 }
 
@@ -5924,6 +5925,7 @@ void GuiApp::drawSharedControls() {
     ImGui::Combo("output res", &ui_.outputResIndex, kOutputResNames, 4);
 
     ImGui::InputText("camera path", ui_.cameraPathFile, sizeof(ui_.cameraPathFile));
+    ImGui::SliderFloat("camera speed", &ui_.cameraSpeed, 0.1f, 3.0f, "%.1fx");
     if (ImGui::Button("load path")) loadCameraPathFromUi();
     if (!path_.empty()) {
         ImGui::SameLine();
