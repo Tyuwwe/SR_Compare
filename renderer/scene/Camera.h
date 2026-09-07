@@ -16,6 +16,8 @@ public:
     float fovY = 1.047197551f; // 60 degrees
     float nearPlane = 0.1f;
     float farPlane = 1000.f;
+    // WASD move-speed multiplier (GUI slider, 0.1..3; 1 = default speed).
+    float moveSpeed = 1.f;
 
     Mat4 view() const;
     Mat4 proj(float aspect) const;
