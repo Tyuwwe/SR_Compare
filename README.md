@@ -375,7 +375,7 @@ an RTX 20+ GPU (other algorithms are unaffected without one).
 
 ## License
 
-This repository's original source is MIT (see `LICENSE`). Third-party SDKs
+This repository itself is licensed under `MITNC-1.0`. Third-party SDKs
 under `third_party/` and scene assets under `assets/` keep their own
 licenses — see `third_party/README.md` and the scene notes above.
 
